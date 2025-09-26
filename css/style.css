@@ -1,0 +1,499 @@
+/* ----------------------------
+   Global Styles
+---------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=TASA+Explorer:wght@400..800&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: #ededed;
+  background: #081b29;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ----------------------------
+   Header
+---------------------------- */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 10%;
+  background: #051129;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 600;
+  color: #00eeff;
+}
+
+.navbar a {
+  display: inline-block;
+  font-size: 18px;
+  margin-left: 20px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #00eeff;
+}
+
+/* ----------------------------
+   Home Section
+---------------------------- */
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 70px 10% 0;
+}
+
+.home-content {
+  max-width: 600px;
+}
+
+.home-content h3 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.home-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin: 10px 0;
+  color: #00eeff;
+}
+
+.home-content p {
+  font-size: 16px;
+  margin: 20px 0 40px;
+}
+
+.home-sci a {
+  display: inline-block;
+  font-size: 24px;
+  margin: 0 10px;
+  color: #00eeff;
+  transition: transform 0.3s;
+}
+
+.home-sci a:hover {
+  transform: translateY(-5px);
+}
+
+.btn-box {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #00eeff;
+  color: #081b29;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-box:hover {
+  background: #00c3cc;
+}
+
+/* ----------------------------
+   About Section
+---------------------------- */
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 10%;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.about-img img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.about-text h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.about-text h2 span {
+  color: #00eeff;
+}
+
+.about-text h4 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* ----------------------------
+   Services Section
+---------------------------- */
+.services {
+  padding: 80px 10%;
+}
+
+.sub-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.sub-title span {
+  color: #00eeff;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.services-list div {
+  background: #112e42;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.services-list div:hover {
+  transform: translateY(-10px);
+}
+
+.services-list i {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #00eeff;
+}
+
+.services-list h2 {
+  margin-bottom: 15px;
+}
+
+.read {
+  display: inline-block;
+  margin-top: 10px;
+  color: #00eeff;
+  font-weight: 600;
+}
+
+/* ----------------------------
+   Technical Skills
+---------------------------- */
+.container1 {
+  padding: 80px 10%;
+}
+
+.heading1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.Technical-bars .bar {
+  margin-bottom: 20px;
+}
+
+.bar i {
+  font-size: 28px;
+  margin-right: 10px;
+}
+
+.info {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.progress-line {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  background: #111;
+  border-radius: 5px;
+}
+
+.progress-line span {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+  background: #00eeff;
+}
+
+/* Example widths */
+.progress-line.html span { width: 90%; }
+.progress-line.css span { width: 85%; }
+.progress-line.javascript span { width: 80%; }
+.progress-line.python span { width: 70%; }
+.progress-line.react span { width: 75%; }
+
+/* ----------------------------
+   Professional Skills
+---------------------------- */
+.radial-bars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.radial-bar {
+  text-align: center;
+  position: relative;
+}
+
+.radial-bar svg {
+  width: 150px;
+  height: 150px;
+  transform: rotate(-90deg);
+}
+
+.progress-bar {
+  fill: none;
+  stroke: #333;
+  stroke-width: 15;
+}
+
+.path {
+  fill: none;
+  stroke: #00eeff;
+  stroke-width: 15;
+  stroke-dasharray: 502;
+  stroke-dashoffset: 502;
+  animation: progress 2s ease forwards;
+}
+
+@keyframes progress {
+  to {
+    stroke-dashoffset: calc(502 - (502 * 0.9)); /* Example for 90% */
+  }
+}
+
+.percentage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.text {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ----------------------------
+   Portfolio Section
+---------------------------- */
+#portfolio {
+  padding: 80px 10%;
+}
+
+.project h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.portfolio-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.row {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.row img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+.layer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 238, 255, 0.8);
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: height 0.5s;
+  color: #081b29;
+  padding: 20px;
+}
+
+.row:hover .layer {
+  height: 100%;
+}
+
+/* ----------------------------
+   Contact Section
+---------------------------- */
+.contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 10%;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.contact-text h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact-text h2 span {
+  color: #00eeff;
+}
+
+.contact-list {
+  margin: 20px 0;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.contact-icons a {
+  font-size: 24px;
+  margin-right: 15px;
+  color: #00eeff;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  background: #112e42;
+  color: #fff;
+  font-size: 16px;
+}
+
+.contact-form .send {
+  background: #00eeff;
+  color: #081b29;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form .send:hover {
+  background: #00c3cc;
+}
+
+/* ----------------------------
+   Footer
+---------------------------- */
+.last-text {
+  text-align: center;
+  padding: 20px;
+  background: #051129;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #00eeff;
+  color: #081b29;
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.top:hover {
+  background: #00c3cc;
+}
+
+/* ----------------------------
+   Responsive Design
+---------------------------- */
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 5%;
+  }
+  .about {
+    flex-direction: column;
+  }
+  .contact {
+    flex-direction: column;
+  }
+}
+/* ===== Responsive Navbar ===== */
+#menu-icon {
+  font-size: 28px;
+  color: #fff;
+  display: none;
+  cursor: pointer;
+  z-index: 10001;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: -100%;
+    width: 100%;
+    background: #051129;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    transition: 0.3s ease;
+  }
+
+  .navbar a {
+    display: block;
+    margin: 15px 0;
+    font-size: 18px;
+  }
+
+  .navbar.active {
+    left: 0;
+  }
+
+  #menu-icon {
+    display: block;
+  }
+}
